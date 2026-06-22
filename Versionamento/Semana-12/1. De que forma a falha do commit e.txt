@@ -1,0 +1,11 @@
+1. De que forma a falha do commit e a necessidade de corrigir o código antes de tentar novamente exercitam seu autocontrole e sua atenção aos detalhes?
+
+A falha do commit me faz prestar mais atenção aos erros e revisar melhor o código antes de enviá-lo. Isso ajuda a ter mais cuidado e responsabilidade no desenvolvimento.
+
+2. Como o fato de o hook corrigir automaticamente o código ajuda a diminuir o estresse e a frustração de lidar com erros de formatação?
+
+Porque ele corrige erros simples sozinho, economizando tempo e evitando retrabalho. Assim, o processo fica mais fácil e menos estressante.
+
+3. Ao final da atividade, ao ter um sistema que garante a qualidade do seu código automaticamente, como você se sente em relação ao padrão de qualidade do seu trabalho? Isso o motiva a manter esse padrão em outros projetos?
+
+Sinto mais confiança no meu código, pois sei que os erros são verificados automaticamente. Isso me incentiva a manter a qualidade e as boas práticas em outros projetos.
